@@ -15,7 +15,7 @@ export default async function Inicio() {
   const ld = {
     "@context": "https://schema.org",
     "@graph": [
-      { "@type": "Organization", name: "GW Digital Company", url: "https://gwdigitalcompany.com", logo: "https://gwdigitalcompany.com/icons/icon.svg" },
+      { "@type": "Organization", name: "GW Digital Company", url: "https://gwdigitalcompany.com", logo: "https://edu.gwdigitalcompany.com/icons/icon.svg" },
       {
         "@type": "SoftwareApplication",
         name: "edu.gw",
@@ -24,7 +24,7 @@ export default async function Inicio() {
         inLanguage: "pt",
         areaServed: { "@type": "Country", name: "Guiné-Bissau" },
         description: "Sistema de gestão escolar para escolas da Guiné-Bissau: matrículas, notas, faltas, boletins, propinas em FCFA, declarações digitais e portal do encarregado.",
-        url: "https://gwdigitalcompany.com",
+        url: "https://edu.gwdigitalcompany.com",
         publisher: { "@type": "Organization", name: "GW Digital Company" },
       },
     ],

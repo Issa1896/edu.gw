@@ -16,7 +16,7 @@ export default async function GestaoBlog({ searchParams }: { searchParams: Promi
 
   return (
     <>
-      <Cabecalho titulo="Blog" subtitulo="Artigos públicos em gwdigitalcompany.com/blog (equipa GW Digital)." acoes={<>
+      <Cabecalho titulo="Blog" subtitulo="Artigos públicos em edu.gwdigitalcompany.com/blog (equipa GW Digital)." acoes={<>
         <BotaoLink href="/blog" variante="secundario" target="_blank">Ver blog</BotaoLink>
         <BotaoLink href="/plataforma/blog/novo">Novo artigo</BotaoLink>
       </>} />

@@ -22,7 +22,7 @@ const titulo = localFont({
   display: "swap",
 });
 
-const SITE = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://gwdigitalcompany.com").replace(/\/$/, "");
+const SITE = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://edu.gwdigitalcompany.com").replace(/\/$/, "");
 const DESCRICAO = "Sistema de gestão escolar para escolas da Guiné-Bissau: matrículas, notas de 0 a 20, faltas, boletins, propinas em FCFA com Orange Money e MTN MoMo, declarações com QR e portal do encarregado.";
 
 export const metadata: Metadata = {

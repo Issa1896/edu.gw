@@ -120,7 +120,7 @@ export const FUNCIONALIDADES: Funcionalidade[] = [
     resumo: "Cada escola com a sua página de notícias aberta a alunos e ao público, e o blog com novidades do edu.gw.",
     intro: "A escola comunica com a comunidade sem precisar de um site próprio: calendário, provas, reuniões e eventos numa página que se partilha no WhatsApp.",
     pontos: [
-      { titulo: "Página da escola", texto: "Apresentação, contactos e notícias, num endereço próprio (gwdigitalcompany.com/escola/nome-da-escola)." },
+      { titulo: "Página da escola", texto: "Apresentação, contactos e notícias, num endereço próprio (edu.gwdigitalcompany.com/escola/nome-da-escola)." },
       { titulo: "Notícias com imagem", texto: "Publique a partir dos Comunicados escolhendo o destino Público, com resumo e imagem." },
       { titulo: "Partilha fácil", texto: "Cada notícia tem botões para WhatsApp e Facebook, com título e imagem na pré-visualização." },
       { titulo: "Dados protegidos", texto: "A página pública nunca mostra dados de alunos, notas ou propinas." },

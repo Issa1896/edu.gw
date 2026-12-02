@@ -22,7 +22,7 @@ export default async function Comunicados({ searchParams }: { searchParams: Prom
   return (
     <>
       <Cabecalho titulo="Comunicados" subtitulo={gere ? (s.escola.pagina_publica && s.escola.slug
-        ? <>Notícias com destino <strong>Público</strong> aparecem em <Link href={`/escola/${s.escola.slug}`} target="_blank" className="text-verde hover:underline">gwdigitalcompany.com/escola/{s.escola.slug}</Link></>
+        ? <>Notícias com destino <strong>Público</strong> aparecem em <Link href={`/escola/${s.escola.slug}`} target="_blank" className="text-verde hover:underline">edu.gwdigitalcompany.com/escola/{s.escola.slug}</Link></>
         : <>Para publicar notícias abertas a alunos e ao público, ative a página pública em <Link href="/configuracoes" className="text-verde hover:underline">Configurações</Link>.</>) : undefined} />
       <Aviso ok={sp.ok} erro={sp.erro} />
       <div className={`grid gap-6 ${gere ? "lg:grid-cols-3" : ""}`}>

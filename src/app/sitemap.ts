@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { supabasePublico } from "@/lib/supabase/publico";
 import { FUNCIONALIDADES } from "@/lib/funcionalidades";
 
-const SITE = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://gwdigitalcompany.com").replace(/\/$/, "");
+const SITE = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://edu.gwdigitalcompany.com").replace(/\/$/, "");
 export const revalidate = 3600;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {

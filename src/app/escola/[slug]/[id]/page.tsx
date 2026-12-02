@@ -47,8 +47,8 @@ export default async function Noticia({ params }: { params: Promise<{ slug: stri
         <article className="mt-8 whitespace-pre-line text-[17px] leading-relaxed">{n.corpo}</article>
         <div className="mt-10 flex flex-wrap gap-3 border-t border-linha pt-6 text-sm">
           <span className="text-suave">Partilhar:</span>
-          <a href={`https://wa.me/?text=${partilha}%20https://gwdigitalcompany.com/escola/${n.slug}/${n.id}`} target="_blank" rel="noopener noreferrer" className="font-medium text-verde hover:underline">WhatsApp</a>
-          <a href={`https://www.facebook.com/sharer/sharer.php?u=https://gwdigitalcompany.com/escola/${n.slug}/${n.id}`} target="_blank" rel="noopener noreferrer" className="font-medium text-verde hover:underline">Facebook</a>
+          <a href={`https://wa.me/?text=${partilha}%20https://edu.gwdigitalcompany.com/escola/${n.slug}/${n.id}`} target="_blank" rel="noopener noreferrer" className="font-medium text-verde hover:underline">WhatsApp</a>
+          <a href={`https://www.facebook.com/sharer/sharer.php?u=https://edu.gwdigitalcompany.com/escola/${n.slug}/${n.id}`} target="_blank" rel="noopener noreferrer" className="font-medium text-verde hover:underline">Facebook</a>
         </div>
       </main>
     </Site>
